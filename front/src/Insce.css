@@ -1,0 +1,415 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+}
+
+.app-shell {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0077cc;
+  padding: 10px 20px;
+  color: white;
+}
+
+.logo {
+  margin: 0;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links li a.active {
+  text-decoration: underline;
+}
+
+.content {
+  margin-top: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+input, button {
+  padding: 8px;
+  margin: 8px 0;
+}
+
+button {
+  background: #0077cc;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #005fa3;
+}
+.advice-page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.advice-page h1 {
+  text-align: center;
+  color: #0077cc;
+  margin-bottom: 10px;
+}
+
+.advice-page p {
+  text-align: center;
+  color: #444;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.advice-page label {
+  font-weight: bold;
+  margin-top: 5px;
+  color: #333;
+}
+
+.advice-page input, 
+.advice-page select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.advice-page button {
+  padding: 12px;
+  background: #0077cc;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.advice-page button:hover {
+  background: #005fa3;
+}
+
+.advice-box {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f0f8ff;
+  border: 1px solid #0077cc;
+  border-radius: 8px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.advice-box p {
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+  .advice-page {
+    padding: 15px;
+    max-width: 95%;
+  }
+}
+
+.calc-page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  font-family: Arial, sans-serif;
+}
+
+.calc-page h1 {
+  font-size: 22px;
+  margin-bottom: 5px;
+  color: #333;
+  text-align: center;
+}
+
+.calc-page p {
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.calc-page label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+  margin-top: 5px;
+}
+
+.calc-page input,
+.calc-page select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.calc-page input:focus,
+.calc-page select:focus {
+  border-color: #007bff;
+}
+
+.calc-page button {
+  padding: 10px;
+  background: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+
+.calc-page button:hover {
+  background: #0056b3;
+}
+
+.results-box {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f9fff0;
+  border: 1px solid #28a745;
+  border-radius: 8px;
+}
+
+.results-box p {
+  margin: 6px 0;
+  line-height: 1.5;
+  font-size: 14px;
+  color: #333;
+}
+
+.about-page {
+  max-width: 700px;
+  line-height: 1.6;
+}
+
+.about-page h1 {
+  color: #0077cc;
+}
+
+.about-page h2 {
+  margin-top: 20px;
+  color: #333;
+}
+
+.about-page ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.about-page ul li {
+  margin: 5px 0;
+  background: #f0f8ff;
+  padding: 8px;
+  border-radius: 6px;
+}
+.home-page {
+  text-align: center;
+}
+
+.hero-section {
+  background: #0077cc;
+  color: white;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.hero-section h1 {
+  margin-bottom: 15px;
+}
+
+.hero-section button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: white;
+  color: #0077cc;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.hero-section button:hover {
+  background: #f0f0f0;
+}
+
+.features {
+  margin-top: 40px;
+}
+
+.feature-list {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  width: 250px;
+  text-align: left;
+}
+
+.cta-section {
+  margin-top: 50px;
+  padding: 30px;
+  background: #f0f8ff;
+  border-radius: 8px;
+}
+
+.cta-buttons {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.cta-buttons button {
+  padding: 10px 20px;
+  background: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cta-buttons button:hover {
+  background: #005fa3;
+}
+.buy-now-page {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+}
+
+.company-card {
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.company-logo {
+  height: 50px;
+  margin-bottom: 10px;
+}
+
+.company-card h2 {
+  margin: 5px 0;
+  color: #004080;
+}
+
+.company-card h3 {
+  margin: 5px 0 15px 0;
+  font-weight: bold;
+}
+
+.company-card ul {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.buy-btn {
+  display: block;
+  text-align: center;
+  background: #004080;
+  color: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.buy-btn:hover {
+  background: #0066cc;
+}
+.account-page {
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.account-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.account-details input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.account-details button {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.account-details button:hover {
+  background-color: #ddd;
+}
+
+

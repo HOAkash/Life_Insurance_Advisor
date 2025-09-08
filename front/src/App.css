@@ -1,0 +1,173 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap'); */
+@import url('https://fonts.googleapis.com/css2?family=MonteCarlo&family=Montez&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+  align-content: center;
+  justify-content: center;
+}
+.login-container,
+.signup-container {
+  width: 350px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ========= Headings ========= */
+.login-container h2,
+.signup-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* ========= Social Login ========= */
+.social-login {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.social-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #f9f9f9;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-size: 14px;
+  color: #333;
+}
+
+.social-button:hover {
+  background: #eee;
+}
+
+.social-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* ========= Separator ========= */
+.seperater {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin: 15px 0;
+}
+
+.seperater span {
+  background: #fff;
+  padding: 0 10px;
+  position: relative;
+  z-index: 1;
+}
+
+.seperater::before,
+.seperater::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid #ccc;
+}
+
+/* ========= Forms ========= */
+.login-form,
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* ========= Input Fields ========= */
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px 40px 12px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.input-field:focus {
+  border-color: #4a90e2;
+}
+
+.material-symbols-rounded {
+  position: absolute;
+  right: 12px;
+  color: #888;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.eye-icon {
+  right: 40px;
+}
+
+/* ========= Buttons ========= */
+.login-button,
+.signup-button {
+  background: #4a90e2;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.login-button:hover,
+.signup-button:hover {
+  background: #357ab7;
+}
+
+/* ========= Links ========= */
+.forgot-possword-link,
+.signup-text a {
+  color: #4a90e2;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.forgot-possword-link:hover,
+.signup-text a:hover {
+  text-decoration: underline;
+}
+
+.signup-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #444;
+}
+
+/* ========= Responsive ========= */
+@media (max-width: 400px) {
+  .login-container,
+  .signup-container {
+    width: 90%;
+    padding: 20px;
+  }
+}
